@@ -1,0 +1,53 @@
+{% extends 'student_base.html' %}
+{% load static %}
+{% block content %}
+
+{% if not request.session.email %}
+<script>
+    alert("you have to login first");location.href="/login/"
+</script>
+{% endif %}
+
+<div class="row heading my-2">
+    <div class="text-center fs-3">Lectures<b class="text-mycolor2">Video<i class="fa-solid fa-video fa-spin "></i></b>
+    <hr class="w-25 mx-auto">
+
+</div>
+</div>
+<!--heading end-->
+<div class="row">
+  <div class="col-sm-10 mx-auto bg-light shadow-lg p-4">
+    <div class="row">
+      <div class="col-sm-4">
+        <ul class="list-group">
+          <li class="list-group-item bg-mycolor1 fw-bold">Category</li>
+          <li class="list-group-item">python</li>
+          <li class="list-group-item">java</li>
+        </ul>
+      </div>
+      <div class="col-sm-8">
+<!--start lecture card-->
+<div class="card mb-3 border-0 shadow-lg my-2">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <iframe class="img-thumbnail" src="https://www.youtube.com/embed/iHNFovgAAsY?si=i89NwF25OGxq4JTk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">PYTHON</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+        <p class="card-text"><small class="text-body-secondary">
+          <b class="text-mycolor1">
+          <i class="fa-solid fa-calender"></i>Posted Date:</b>28-07-2025</small>
+        <span class="badge  bg-mycolor2 float-end text-light">Python</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+<!--end lecture card-->
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

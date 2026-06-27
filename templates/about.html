@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+        <div class="row aboutus py-3">
+            <p class="fs-3 text-center">About<b class="text-mycolor2">Us</b></p>
+            <div class="col-sm-10 mx-auto">
+                <div class="row py-2">
+                    <div class="col-sm-6">
+                        <img src="{% static 'images/tabout.jpg' %} "class="img-thumbnail aboutimg w-100">
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="pt-2" style="text-align: justify;"><b>TechTrek</b> is your ultimate companion on the journey through technology and learning. Designed to empower students, professionals, and curious minds, TechTrek offers a wide range of interactive and industry-relevant courses in fields like<b class="text-mycolor2"> programming, data science, AI, web development, cybersecurity, and more</b></p>
+                             <p class="pt-1" style="text-align: justify;"><b>At TechTrek,</b> we believe learning should be a journey — exciting, engaging, and tailored to your pace. Our platform combines expert-led tutorials, hands-on projects, quizzes, and real-world case studies to ensure every learner not only understands the concepts but can apply them with confidence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+{% endblock %}

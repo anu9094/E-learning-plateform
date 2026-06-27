@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<!-- start gallery-->
+         <div class="row gallery py-2">
+             <p class="fs-3 text-center">Picture<b class="text-mycolor2">Gallery</b></p>
+             <div class="col-sm-10 mx-auto">
+                <!--gallery section start-->
+                <div class="row py-3">
+                    <!--gallery section first start-->
+                    <div class="col-sm-4 p-1">
+                        <img src="{% static 'images/p1.png' %}"  class="img-thumbnail imggallery w-100"/>
+                    </div>
+                    <!--gallery section first end-->
+                                        <!--gallery section first start-->
+                    <div class="col-sm-4 p-1">
+                        <img src="{% static 'images/p2.png' %}"  class="img-thumbnail imggallery w-100"/>
+                    </div>
+                    <!--gallery section first end-->
+                                        <!--gallery section first start-->
+                    <div class="col-sm-4 p-1">
+                        <img src="{% static 'images/p3.png' %}"  class="img-thumbnail imggallery w-100"/>
+                    </div>
+                    <!--gallery section first end-->
+
+                </div>
+                <!--gallery section end-->
+                                <!--gallery section start-->
+                <div class="row py-3">
+                    <!--gallery section first start-->
+                    <div class="col-sm-4 p-1">
+                        <img src="{% static 'images/p4.png' %}"  class="img-thumbnail imggallery w-100"/>
+                    </div>
+                    <!--gallery section first end-->
+                                        <!--gallery section first start-->
+                    <div class="col-sm-4 p-1">
+                        <img src="{% static 'images/p5.png' %}"  class="img-thumbnail imggallery w-100"/>
+                    </div>
+                    <!--gallery section first end-->
+                                        <!--gallery section first start-->
+                    <div class="col-sm-4 p-1">
+                        <img src="{% static 'images/p6.png' %}"  class="img-thumbnail imggallery w-100"/>
+                    </div>
+                    <!--gallery section first end-->
+
+                </div>
+                <!--gallery section end-->
+             </div>
+         </div>
+         <!-- end gallery-->
+
+{% endblock %}

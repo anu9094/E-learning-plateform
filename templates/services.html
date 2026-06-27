@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<!-- start services-->
+         <div class="row services py-2">
+         <p class="fs-3 text-center">Our<b class="text-mycolor2">Services</b></p>
+         <div class="col-sm-10 mx-auto">
+            <div class="row py-3">
+                <!--services card start-->
+                <div class="col-sm-3">
+                    <div class="card mx-auto shadow-lg ">
+  <img src="{% static 'images/p1.png' %}" class="card-img-top img-fluid servicesimg" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Video Lectures</h5>
+    <p class="card-text">Our video lectures are the heart of the learning experience at TechTrek. Each lecture is carefully designed by educators to provide clear, concise, and real-world-based explanations of technical topics.
+    </p>
+    <a href="#" class="btn btn-danger">Know More</a>
+  </div>
+</div>
+                </div>
+                <!--services card end-->
+                                <!--vervices card start-->
+                <div class="col-sm-3">
+                    <div class="card mx-auto shadow-lg ">
+  <img src="{% static 'images/p3.png' %}" class="card-img-top img-fluid servicesimg" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Notes</h5>
+    <p class="card-text">TechTrek's E-Notes are your smart study companions designed to simplify complex topics and make revision fast and effective.Whether you're reviewing a module or preparing for exams,TechTrek’s E-Notes help you learn smarter</p>
+    <a href="#" class="btn btn-danger">Know More</a>
+  </div>
+</div>
+                </div>
+                <!--services card end-->
+                                <!--services card start-->
+                <div class="col-sm-3">
+                    <div class="card mx-auto shadow-lg ">
+  <img src="{% static 'images/p4.png' %}" class="card-img-top img-fluid servicesimg" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Software Kit downloading</h5>
+    <p class="card-text">Boost your career with industry-recognized certifications from TechTrek.After successfully completing a course, you’ll earn a digital certificate that validates your skills and showcases your commitment to learning.
+</p>
+    <a href="#" class="btn btn-danger">Know More</a>
+  </div>
+</div>
+                </div>
+                <!--services card end-->
+                                <!--services card start-->
+                <div class="col-sm-3">
+                    <div class="card mx-auto shadow-lg ">
+  <img src="{% static 'images/p2.png' %}" class="card-img-top img-fluid servicesimg" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Tasks</h5>
+    <p class="card-text">Put your knowledge to the ultimate test with TechTrek’s Mock Tests — designed to mirror real-world exam formats and challenge you at every step.With TechTrek’s Mock Tests, you’ll enter every exam room ready to ace it.
+
+</p>
+    <a href="#" class="btn btn-danger">Know More</a>
+  </div>
+</div>
+                </div>
+                <!--services card end-->
+            </div>
+         </div>
+         </div>
+         <!-- end services-->
+{% endblock %}

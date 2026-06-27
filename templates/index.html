@@ -1,0 +1,108 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<!-- start slider -->
+         <div class="row slider">
+            <div class="col-sm-12 p-0">
+                <div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+    
+      <img src="{% static 'images/mlogo.jpg' %}" class="d-block w-100 img-fluid sliderimg" alt="...">
+      </div>
+    <div class="carousel-item">
+      <img src="{% static 'images/tech.jpg' %}" class="d-block w-100 img-fluid sliderimg" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="{% static 'images/trek.jpg' %}" class="d-block w-100 img-fluid sliderimg" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+            </div>
+         </div>
+         <!-- end slider-->
+
+
+          <!--start About us-->
+<div class="row aboutus py-3">
+            <p class="fs-3 text-center">About<b class="text-mycolor2">Us</b></p>
+            <div class="col-sm-10 mx-auto">
+                <div class="row py-2">
+                    <div class="col-sm-6">
+                        <img src="{% static 'images/tabout.jpg' %}"class="img-thumbnail aboutimg w-100">
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="pt-2" style="text-align: justify;"><b>TechTrek</b> is your ultimate companion on the journey through technology and learning. Designed to empower students, professionals, and curious minds, TechTrek offers a wide range of interactive and industry-relevant courses in fields like<b class="text-mycolor2"> programming, data science, AI, web development, cybersecurity, and more</b></p>
+                             <p class="pt-1" style="text-align: justify;"><b>At TechTrek,</b> we believe learning should be a journey — exciting, engaging, and tailored to your pace. Our platform combines expert-led tutorials, hands-on projects, quizzes, and real-world case studies to ensure every learner not only understands the concepts but can apply them with confidence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <!--end about us-->
+<!-- start services-->
+         <div class="row services py-2">
+         <p class="fs-3 text-center">Our<b class="text-mycolor2">Services</b></p>
+         <div class="col-sm-10 mx-auto">
+            <div class="row py-3">
+                <!--services card start-->
+                <div class="col-sm-3">
+                    <div class="card mx-auto shadow-lg ">
+  <img src="{% static 'images/logo.jpg' %}" class="card-img-top img-fluid servicesimg" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Video Lectures</h5>
+    <p class="card-text">Our video lectures are the heart of the learning experience at TechTrek. Each lecture is carefully designed by educators to provide clear, concise, and real-world-based explanations of technical topics.
+    </p>
+    <a href="#" class="btn btn-danger">Know More</a>
+  </div>
+</div>
+                </div>
+                <!--services card end-->
+                                <!--vervices card start-->
+                <div class="col-sm-3">
+                    <div class="card mx-auto shadow-lg ">
+  <img src="{% static 'images/logo.jpg' %}" class="card-img-top img-fluid servicesimg" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Notes</h5>
+    <p class="card-text">TechTrek's E-Notes are your smart study companions designed to simplify complex topics and make revision fast and effective.Whether you're reviewing a module or preparing for exams,TechTrek’s E-Notes help you learn smarter</p>
+    <a href="#" class="btn btn-danger">Know More</a>
+  </div>
+</div>
+                </div>
+                <!--services card end-->
+                                <!--services card start-->
+                <div class="col-sm-3">
+                    <div class="card mx-auto shadow-lg ">
+  <img src="{% static 'images/logo.jpg' %}" class="card-img-top img-fluid servicesimg" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Certification</h5>
+    <p class="card-text">Boost your career with industry-recognized certifications from TechTrek.After successfully completing a course, you’ll earn a digital certificate that validates your skills and showcases your commitment to learning.
+</p>
+    <a href="#" class="btn btn-danger">Know More</a>
+  </div>
+</div>
+                </div>
+                <!--services card end-->
+                                <!--services card start-->
+                <div class="col-sm-3">
+                    <div class="card mx-auto shadow-lg ">
+  <img src="{% static 'images/logo.jpg' %}" class="card-img-top img-fluid servicesimg" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Mock Tests</h5>
+    <p class="card-text">Put your knowledge to the ultimate test with TechTrek’s Mock Tests — designed to mirror real-world exam formats and challenge you at every step.With TechTrek’s Mock Tests, you’ll enter every exam room ready to ace it.
+
+</p>
+    <a href="#" class="btn btn-danger">Know More</a>
+  </div>
+</div>
+                </div>
+                <!--services card end-->
+{% endblock %}
